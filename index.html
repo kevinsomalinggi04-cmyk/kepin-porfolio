@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- ===== SEO ===== -->
+  <title>Kevin Apriliano Somalinggi | Web Developer &amp; Mahasiswa Teknik Informatika</title>
+  <meta name="description" content="Portofolio Kevin Apriliano Somalinggi, mahasiswa Teknik Informatika dan web developer dari Indonesia. Lihat keahlian, project, dan kontak.">
+  <meta name="author" content="Kevin Apriliano Somalinggi">
+  <meta name="keywords" content="Kevin Apriliano Somalinggi, portofolio, web developer, teknik informatika, Indonesia">
+  <meta name="theme-color" content="#08090c">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Kevin Apriliano Somalinggi | Portofolio">
+  <meta property="og:description" content="Mahasiswa Teknik Informatika dan Web Developer dari Indonesia.">
+  <meta property="og:locale" content="id_ID">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Kevin Apriliano Somalinggi",
+    "jobTitle": "Web Developer",
+    "address": { "@type": "PostalAddress", "addressCountry": "ID" }
+  }
+  </script>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2308090c'/%3E%3Ctext x='32' y='44' font-family='Arial' font-size='34' font-weight='700' text-anchor='middle' fill='%2300c8ff'%3EK%3C/text%3E%3C/svg%3E">
+
+  <!-- ===== Font, Ikon, CSS ===== -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+
+  <!-- ===== LOADING ===== -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader-ring"></div>
+    <span>Loading...</span>
+  </div>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="header" id="header">
+    <nav class="nav container" aria-label="Navigasi utama">
+      <a href="#home" class="logo">Kevin<span>.</span></a>
+      <button class="nav-toggle" id="navToggle" aria-label="Buka menu" aria-expanded="false" aria-controls="navMenu">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ===== HOME ===== -->
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-text reveal">
+          <p class="eyebrow">Selamat datang di portofolio saya</p>
+          <h1>Hi, I'm <span class="neon">Kevin</span></h1>
+          <p class="role">Saya seorang <span id="typing">Web Developer</span><span class="cursor" aria-hidden="true">|</span></p>
+          <p class="lead">Saya Kevin Apriliano Somalinggi, mahasiswa Teknik Informatika dari Indonesia yang senang membangun website modern, rapi, dan mudah digunakan.</p>
+          <div class="btn-group">
+            <a href="CV-Kevin-Apriliano.pdf" class="btn btn-primary" download><i class="fa-solid fa-download"></i> Download CV</a>
+            <a href="#projects" class="btn btn-outline">View My Projects <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+        <div class="hero-photo reveal">
+          <!-- GANTI FOTO: timpa file foto.jpg (sebaiknya persegi) -->
+          <div class="photo-ring">
+            <img src="foto.jpg" alt="Foto profil Kevin Apriliano Somalinggi" width="320" height="320">
+          </div>
+          <span class="chip chip-1"><i class="fa-solid fa-code"></i> Web Developer</span>
+          <span class="chip chip-2"><i class="fa-solid fa-location-dot"></i> Indonesia</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section class="section" id="about">
+      <div class="container">
+        <h2 class="section-title reveal">About <span class="neon">Me</span></h2>
+        <div class="about-grid">
+          <div class="about-intro reveal">
+            <h3>Perkenalan</h3>
+            <p>Halo! Saya Kevin, mahasiswa Teknik Informatika sekaligus web developer. Saya menikmati proses mengubah ide menjadi tampilan yang bisa dipakai orang lain.</p>
+            <p>Saya terus belajar lewat tugas kuliah dan project pribadi, mulai dari website sederhana sampai aplikasi kecil.</p>
+            <ul class="info-list">
+              <li><strong>Nama</strong><span>Kevin Apriliano Somalinggi</span></li>
+              <li><strong>NIM</strong><span>6150101250035</span></li>
+              <li><strong>Jurusan</strong><span>Teknik Informatika</span></li>
+              <li><strong>Profesi</strong><span>Mahasiswa / Web Developer</span></li>
+              <li><strong>Lokasi</strong><span>Indonesia</span></li>
+            </ul>
+          </div>
+          <div class="about-cards">
+            <article class="card info-card reveal">
+              <i class="fa-solid fa-graduation-cap"></i>
+              <h3>Latar Belakang Pendidikan</h3>
+              <p>Sedang menempuh pendidikan di jurusan Teknik Informatika, mempelajari dasar pemrograman, basis data, dan pengembangan perangkat lunak.</p>
+            </article>
+            <article class="card info-card reveal">
+              <i class="fa-solid fa-laptop-code"></i>
+              <h3>Minat Teknologi</h3>
+              <p>Tertarik pada pengembangan web, aplikasi, dan desain UI/UX yang nyaman digunakan.</p>
+            </article>
+            <article class="card info-card reveal">
+              <i class="fa-solid fa-lightbulb"></i>
+              <h3>Pemrograman</h3>
+              <p>Senang memecahkan masalah dengan JavaScript, Java, dan Python, serta mengelola data dengan MySQL.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SKILLS ===== -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <h2 class="section-title reveal">My <span class="neon">Skills</span></h2>
+        <p class="section-sub reveal">Teknologi dan tools yang saya pelajari dan gunakan.</p>
+        <!-- UBAH PERSENTASE: ganti angka pada --level DAN pada teks <b> -->
+        <div class="skills-grid">
+          <div class="card skill reveal" style="--level:85%">
+            <div class="skill-head"><span><i class="fa-brands fa-html5"></i> HTML</span><b>85%</b></div>
+            <div class="bar" aria-hidden="true"><span></span></div>
+          </div>
+          <div class="card skill reveal" style="--level:80%">
+            <div class="skill-head"><span><i class="fa-brands fa-css3-alt"></i> CSS</span><b>80%</b></div>
+            <div class="bar" aria-hidden="true"><span></span></div>
+          </div>
+          <div class="card skill reveal" style="--level:70%">
+            <div class="skill-head"><span><i class="fa-brands fa-js"></i> JavaScript</span><b>70%</b></div>
+            <div class="bar" aria-hidden="true"><span></span></div>
+          </div>
+          <div class="card skill reveal" style="--level:70%">
+            <div class="skill-head"><span><i class="fa-brands fa-java"></i> Java</span><b>70%</b></div>
+            <div class="bar" aria-hidden="true"><span></span></div>
+          </div>
+          <div class="card skill reveal" style="--level:65%">
+            <div class="skill-head"><span><i class="fa-brands fa-python"></i> Python</span><b>65%</b></div>
+            <div class="bar" aria-hidden="true"><span></span></div>
+          </div>
+          <div class="card skill reveal" style="--level:70%">
+            <div class="skill-head"><span><i class="fa-solid fa-database"></i> MySQL</span><b>70%</b></div>
+            <div class="bar" aria-hidden="true"><span></span></div>
+          </div>
+          <div class="card skill reveal" style="--level:75%">
+            <div class="skill-head"><span><i class="fa-solid fa-pen-ruler"></i> UI/UX Design</span><b>75%</b></div>
+            <div class="bar" aria-hidden="true"><span></span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PROJECTS ===== -->
+    <section class="section" id="projects">
+      <div class="container">
+        <h2 class="section-title reveal">My <span class="neon">Projects</span></h2>
+        <p class="section-sub reveal">Beberapa karya yang saya kerjakan.</p>
+        <!-- GANTI LINK: ubah href="#" pada tombol Demo dan Source Code -->
+        <div class="projects-grid">
+          <article class="card project reveal">
+            <div class="project-img"><img src="project-gereja.svg" alt="Ilustrasi website gereja" width="600" height="360" loading="lazy"></div>
+            <div class="project-body">
+              <h3>Website Gereja</h3>
+              <p>Website informasi gereja berisi jadwal ibadah, pengumuman, galeri kegiatan, dan kontak.</p>
+              <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+              <div class="project-links">
+                <a href="#" class="btn btn-small btn-primary"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a>
+                <a href="#" class="btn btn-small btn-outline"><i class="fa-brands fa-github"></i> Source Code</a>
+              </div>
+            </div>
+          </article>
+          <article class="card project reveal">
+            <div class="project-img"><img src="project-cafe.svg" alt="Ilustrasi desain website cafe" width="600" height="360" loading="lazy"></div>
+            <div class="project-body">
+              <h3>Desain Website Cafe</h3>
+              <p>Konsep UI website cafe dengan daftar menu, promo, suasana tempat, dan informasi reservasi.</p>
+              <div class="tags"><span>UI/UX</span><span>HTML</span><span>CSS</span></div>
+              <div class="project-links">
+                <a href="#" class="btn btn-small btn-primary"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a>
+                <a href="#" class="btn btn-small btn-outline"><i class="fa-brands fa-github"></i> Source Code</a>
+              </div>
+            </div>
+          </article>
+          <article class="card project reveal">
+            <div class="project-img"><img src="project-app.svg" alt="Ilustrasi aplikasi daftar tugas" width="600" height="360" loading="lazy"></div>
+            <div class="project-body">
+              <h3>Aplikasi Daftar Tugas</h3>
+              <p>Aplikasi sederhana untuk menambah, menandai, dan menghapus tugas harian.</p>
+              <div class="tags"><span>JavaScript</span><span>LocalStorage</span></div>
+              <div class="project-links">
+                <a href="#" class="btn btn-small btn-primary"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a>
+                <a href="#" class="btn btn-small btn-outline"><i class="fa-brands fa-github"></i> Source Code</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="section section-alt" id="contact">
+      <div class="container">
+        <h2 class="section-title reveal">Contact <span class="neon">Me</span></h2>
+        <p class="section-sub reveal">Punya pertanyaan atau ingin bekerja sama? Kirim pesan.</p>
+        <div class="contact-grid">
+          <!-- GANTI KONTAK: ubah username dan email di bawah ini -->
+          <div class="contact-list">
+            <a class="card contact-item reveal" href="https://www.instagram.com/k.kevinss/" target="_blank" rel="noopener">
+              <i class="fa-brands fa-instagram"></i><div><h3>Instagram</h3><p>@k.kevinss</p></div>
+            </a>
+            <a class="card contact-item reveal" href="https://github.com/USERNAME_GITHUB" target="_blank" rel="noopener">
+              <i class="fa-brands fa-github"></i><div><h3>GitHub</h3><p>github.com/USERNAME_GITHUB</p></div>
+            </a>
+            <a class="card contact-item reveal" id="emailLink" href="mailto:kevinsomalinggi04@gmail.com">
+              <i class="fa-solid fa-envelope"></i><div><h3>Email</h3><p>kevinsomalinggi04@gmail.com</p></div>
+            </a>
+          </div>
+
+          <form class="card contact-form reveal" id="contactForm" novalidate>
+            <label for="name">Nama</label>
+            <input type="text" id="name" name="name" placeholder="Nama kamu" autocomplete="name" required>
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="nama@email.com" autocomplete="email" required>
+            <label for="message">Pesan</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tulis pesanmu..." required></textarea>
+            <button type="submit" class="btn btn-primary" id="submitBtn"><i class="fa-solid fa-paper-plane"></i> Kirim Pesan</button>
+            <p class="form-status" id="formStatus" role="status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; <span id="year">2026</span> Kevin Apriliano Somalinggi. All rights reserved.</p>
+  </footer>
+
+  <button class="to-top" id="toTop" aria-label="Kembali ke atas"><i class="fa-solid fa-arrow-up"></i></button>
+  <div class="toast" id="toast" role="status"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
